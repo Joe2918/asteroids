@@ -40,6 +40,11 @@ def main():
                 print("Game over!")
                 sys.exit()
 
+        for a in asteroids:
+            for shot in shots:
+                if shot.check_collisions(a):
+                    a.kill()
+                    shot.kill()
         updatable.update(dt)
         
         screen.fill("black")

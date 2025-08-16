@@ -43,7 +43,7 @@ def main():
         for a in asteroids:
             for shot in shots:
                 if shot.check_collisions(a):
-                    a.kill()
+                    a.split()
                     shot.kill()
         updatable.update(dt)
         
